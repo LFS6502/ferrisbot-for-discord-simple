@@ -145,7 +145,7 @@ pub(crate) async fn rustc_id_and_flags(
 
 	let flags = params
 		.get("flags")
-		.unwrap_or("-Copt-level=3 --edition=2021")
+		.unwrap_or("-Copt-level=3 --edition=2024")
 		.to_owned();
 
 	Ok((target.id, flags))

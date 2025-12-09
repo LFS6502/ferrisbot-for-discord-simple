@@ -246,7 +246,7 @@ async fn respond_codeblock(
 /// ``​`
 /// ```
 /// Optional arguments:
-/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2021"`
+/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2024"`
 /// - `rustc`: compiler version to invoke. Defaults to `nightly`. Possible values: `nightly`, `beta` or full version like `1.45.2`
 #[poise::command(prefix_command, category = "Godbolt", broadcast_typing, track_edits)]
 pub async fn godbolt(
@@ -279,7 +279,7 @@ pub async fn godbolt(
 /// ``​`
 /// ```
 /// Optional arguments:
-/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2021"`
+/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2024"`
 /// - `rustc`: compiler version to invoke. Defaults to `nightly`. Possible values: `nightly`, `beta` or full version like `1.45.2`
 #[poise::command(prefix_command, category = "Godbolt", broadcast_typing, track_edits)]
 pub async fn mca(
@@ -315,7 +315,7 @@ pub async fn mca(
 /// ``​`
 /// ```
 /// Optional arguments:
-/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2021"`
+/// - `flags`: flags to pass to rustc invocation. Defaults to `"-Copt-level=3 --edition=2024"`
 /// - `rustc`: compiler version to invoke. Defaults to `nightly`. Possible values: `nightly`, `beta` or full version like `1.45.2`
 #[poise::command(prefix_command, category = "Godbolt", broadcast_typing, track_edits)]
 pub async fn llvmir(
